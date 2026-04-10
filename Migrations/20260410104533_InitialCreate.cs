@@ -32,10 +32,10 @@ namespace StripeWebApp.Migrations
                 columns: new[] { "Id", "ImageUrl", "Name", "PriceId" },
                 values: new object[,]
                 {
-                    { 1, "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400", "T-Shirt", "price_YOUR_PRICE_ID_1" },
-                    { 2, "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400", "Hoodie", "price_YOUR_PRICE_ID_2" },
-                    { 3, "https://images.unsplash.com/photo-1588850561407-ed78c334e67a?w=400", "Cap", "price_YOUR_PRICE_ID_3" },
-                    { 4, "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400", "Sneakers", "price_YOUR_PRICE_ID_4" }
+                    { 1, "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400", "T-Shirt", "price_1TKcVDDlyb8LCbKlDLRKEh3A" },
+                    { 2, "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400", "Hoodie", "price_1TKcVDDlyb8LCbKlDLRKEh3A" },
+                    { 3, "https://images.unsplash.com/photo-1588850561407-ed78c334e67a?w=400", "Cap", "price_1TKcVDDlyb8LCbKlDLRKEh3A" },
+                    { 4, "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400", "Sneakers", "price_1TKcVDDlyb8LCbKlDLRKEh3A" }
                 });
         }
 

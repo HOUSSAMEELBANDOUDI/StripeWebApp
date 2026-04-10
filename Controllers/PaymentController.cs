@@ -25,7 +25,7 @@ namespace StripeWebApp.Controllers
         [HttpPost]
         public ActionResult CreateCheckout([Bind("Id, Name, ImageUrl, PriceId")] Item item)
         {
-            var domain = "https://localhost:7238";
+            var domain = $"{Request.Scheme}://{Request.Host}";
             var options = new SessionCreateOptions
             {
                 LineItems = new List<SessionLineItemOptions>
@@ -36,7 +36,7 @@ namespace StripeWebApp.Controllers
                         Quantity = 1,
                     },
                 },
-                Mode = "payment",
+                Mode = "subscription",
                 SuccessUrl = domain + "/Payment/Success",
                 CancelUrl = domain + "/Payment/Cancel",
             };

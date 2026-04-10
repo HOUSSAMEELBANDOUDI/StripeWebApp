@@ -11,7 +11,7 @@ using StripeWebApp.Data;
 namespace StripeWebApp.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20260410100238_InitialCreate")]
+    [Migration("20260410104533_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />
@@ -54,28 +54,28 @@ namespace StripeWebApp.Migrations
                             Id = 1,
                             ImageUrl = "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
                             Name = "T-Shirt",
-                            PriceId = "price_YOUR_PRICE_ID_1"
+                            PriceId = "price_1TKcVDDlyb8LCbKlDLRKEh3A"
                         },
                         new
                         {
                             Id = 2,
                             ImageUrl = "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400",
                             Name = "Hoodie",
-                            PriceId = "price_YOUR_PRICE_ID_2"
+                            PriceId = "price_1TKcVDDlyb8LCbKlDLRKEh3A"
                         },
                         new
                         {
                             Id = 3,
                             ImageUrl = "https://images.unsplash.com/photo-1588850561407-ed78c334e67a?w=400",
                             Name = "Cap",
-                            PriceId = "price_YOUR_PRICE_ID_3"
+                            PriceId = "price_1TKcVDDlyb8LCbKlDLRKEh3A"
                         },
                         new
                         {
                             Id = 4,
                             ImageUrl = "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
                             Name = "Sneakers",
-                            PriceId = "price_YOUR_PRICE_ID_4"
+                            PriceId = "price_1TKcVDDlyb8LCbKlDLRKEh3A"
                         });
                 });
 #pragma warning restore 612, 618
